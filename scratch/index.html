@@ -5,75 +5,192 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Scratch — vinyl-first DJ app for Android</title>
   <meta name="description" content="Scratch is a vinyl-first two-deck DJ app for Android with scratching, tempo sync, EQ, loops, and per-rack effects. Local-first and privacy-friendly.">
+  <meta name="theme-color" content="#05080b">
+  <meta property="og:title" content="Scratch — vinyl-first DJ app for Android">
+  <meta property="og:description" content="Two decks, real scratch, tempo/key lock, EQ, loops, and per-rack FX. Local-first, no accounts, no ads, no analytics.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://tkleisas.github.io/scratch/assets/screenshot-main.png">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/icon.png">
   <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-  <div class="wrap">
-    <header>
-      <img src="assets/icon.png" alt="Scratch app icon">
-      <span class="brand">SCRATCH</span>
-      <nav>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="./" aria-label="Scratch home">
+        <img src="assets/icon.png" alt="" width="42" height="42">
+        <span>
+          <span class="brand-word">SCRATCH</span>
+          <span class="brand-by">by bokontep</span>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="Main navigation">
         <a href="#features">Features</a>
-        <a href="#screens">Screens</a>
+        <a href="#screenshots">Screenshots</a>
+        <a href="#privacy">Privacy</a>
+        <a href="mailto:tasos.kleisas@gmail.com">Contact</a>
+        <a class="nav-cta" href="privacy/">Privacy policy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="wrap hero">
+      <div>
+        <p class="eyebrow">Android · local-first DJ app</p>
+        <h1>Two decks.<br><span>Real scratch.</span></h1>
+        <p class="lede">
+          Scratch is a vinyl-first two-deck DJ app for Android. Load your local
+          library, scratch on responsive platters, beat-match with tempo and
+          key lock, shape the mix with EQ and filters, and punch in effects from
+          each deck or the master bus.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="privacy/">Privacy policy</a>
+          <a class="btn" href="mailto:tasos.kleisas@gmail.com">Contact the developer</a>
+        </div>
+        <p class="meta">Android 10+ · landscape · local library · no accounts · no ads</p>
+      </div>
+      <div class="hero-visual">
+        <img src="assets/screenshot-main.png" alt="Scratch dual-deck DJ interface on Android" width="1600" height="720">
+        <span class="hero-badge">Google Play release coming soon</span>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Built for the mix</p>
+            <h2>Dual platters. A proper channel strip.</h2>
+          </div>
+          <p>Low-latency native audio, tactile controls, and a local library that never leaves your phone.</p>
+        </div>
+        <div class="feature-grid">
+          <article class="card">
+            <span class="card-number">01</span>
+            <h3>Dual vinyl platters</h3>
+            <p>Scratch, jog, nudge, and spin back with variable-rate interpolation and responsive touch handling.</p>
+          </article>
+          <article class="card">
+            <span class="card-number">02</span>
+            <h3>Tempo, key lock &amp; sync</h3>
+            <p>50–200% tempo control, WSOLA key lock, and BPM sync between decks without leaving the platter.</p>
+          </article>
+          <article class="card">
+            <span class="card-number">03</span>
+            <h3>EQ &amp; filters</h3>
+            <p>An eight-node graphical EQ plus independent low-pass and high-pass filters on each deck.</p>
+          </article>
+          <article class="card">
+            <span class="card-number">04</span>
+            <h3>Loops &amp; queues</h3>
+            <p>Set loop in/out, build persistent deck queues, and save queue presets for later sets.</p>
+          </article>
+          <article class="card">
+            <span class="card-number">05</span>
+            <h3>Per-rack FX</h3>
+            <p>Independent A, B, and master racks with ordered insert chains and per-effect punch pads.</p>
+          </article>
+          <article class="card">
+            <span class="card-number">06</span>
+            <h3>Local-first library</h3>
+            <p>Your audio stays on your phone. No account, no ads, no analytics, and no network permission.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="screenshots">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Inside Scratch</p>
+            <h2>Play, shape, punch, loop.</h2>
+          </div>
+          <p>The whole set is visible at once: platters, transport, filters, tempo, loops, FX pads, mixer, and spectra.</p>
+        </div>
+        <div class="gallery">
+          <figure class="shot">
+            <img loading="lazy" src="assets/screenshot-main.png" alt="Scratch dual decks, mixer, FX pads, and spectra" width="1600" height="720">
+            <figcaption>Two decks · channel volume · crossfader · punch FX · master spectrum</figcaption>
+          </figure>
+          <figure class="shot">
+            <img loading="lazy" src="assets/screenshot-eq.png" alt="Scratch graphical EQ with pre and post spectra" width="1600" height="720">
+            <figcaption>Eight-node graphical EQ with pre/post spectra</figcaption>
+          </figure>
+          <figure class="shot">
+            <img loading="lazy" src="assets/screenshot-settings.png" alt="Scratch autoplay and crossfade settings" width="1600" height="720">
+            <figcaption>Autoplay, crossfade, and persistent settings</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="download">
+      <div class="wrap download">
+        <div>
+          <p class="eyebrow">Android release</p>
+          <h2>Take the decks with you.</h2>
+          <p>
+            Scratch is being prepared for Google Play. The Android build runs
+            fully offline, reads your local audio library, and keeps queues,
+            presets, and caches on the device. Use the privacy policy in the
+            store listing or read it here first.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="privacy/">Privacy policy</a>
+            <a class="btn" href="mailto:tasos.kleisas@gmail.com">Contact</a>
+          </div>
+        </div>
+        <ul class="checks">
+          <li>Android 10+ landscape interface</li>
+          <li>Dual decks, scratch, loops, and tempo sync</li>
+          <li>Per-deck and master FX racks</li>
+          <li>Local library and persistent queues</li>
+          <li>No account, ads, analytics, or tracking</li>
+          <li>Privacy policy ready for the Play Store listing</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="privacy">
+      <div class="wrap privacy">
+        <div>
+          <p class="eyebrow">Privacy</p>
+          <h2>Your music stays local.</h2>
+          <p>
+            Scratch does not require an account and does not include analytics,
+            advertising, or tracking. Library metadata, queues, settings, FX
+            chains, and decoded audio caches are stored on your device. The app
+            has no network permission.
+          </p>
+          <p><a href="privacy/">Read the full privacy policy</a></p>
+        </div>
+        <div>
+          <span class="pill">LOCAL FIRST</span>
+          <ul class="checks">
+            <li>No account or sign-in</li>
+            <li>No ads or tracking SDKs</li>
+            <li>Audio stays on the device</li>
+            <li>Clear app data or uninstall to remove local state</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <div>
+        <strong>Scratch</strong> is a Bokontep music project. Android and Linux
+        desktop builds share the same DSP.
+      </div>
+      <div class="footer-links">
         <a href="privacy/">Privacy</a>
         <a href="mailto:tasos.kleisas@gmail.com">Contact</a>
-      </nav>
-    </header>
-
-    <main>
-      <section class="hero">
-        <img src="assets/icon.png" alt="Scratch vinyl record app icon">
-        <div>
-          <div class="eyebrow">Android · In development</div>
-          <h1>Two decks.<br>Real scratch.</h1>
-          <p class="lede">Scratch is a vinyl-first DJ app for Android. Load your local library, scratch on responsive platters, beat-match with tempo and key lock, shape the mix with EQ and filters, and punch in effects from each deck or the master bus.</p>
-          <div class="actions">
-            <a class="button primary" href="privacy/">Privacy policy</a>
-            <a class="button secondary" href="mailto:tasos.kleisas@gmail.com">Contact the developer</a>
-          </div>
-          <p class="meta">Google Play release coming soon. Scratch runs entirely on your device.</p>
-        </div>
-      </section>
-
-      <section id="features">
-        <h2>Built for the mix</h2>
-        <p class="sub">Dual platters, a proper channel strip, and low-latency native audio.</p>
-        <div class="features">
-          <div class="card"><h3>Dual vinyl platters</h3><p>Scratch, jog, nudge, and spin back with variable-rate interpolation.</p></div>
-          <div class="card"><h3>Tempo, key lock &amp; sync</h3><p>50–200% tempo, WSOLA key lock, and BPM sync between decks.</p></div>
-          <div class="card"><h3>EQ &amp; filters</h3><p>Eight-node graphical EQ plus per-deck low-pass and high-pass filters.</p></div>
-          <div class="card"><h3>Loops &amp; queues</h3><p>Set loop in/out, build persistent deck queues, and save queue presets.</p></div>
-          <div class="card"><h3>Per-rack FX</h3><p>Independent A, B, and master racks with ordered inserts and punch sends.</p></div>
-          <div class="card"><h3>Local-first library</h3><p>Your audio stays on your phone. No account, no ads, no analytics.</p></div>
-        </div>
-      </section>
-
-      <section id="screens">
-        <h2>On the decks</h2>
-        <p class="sub">A landscape-first interface built for fingers, not menus.</p>
-        <div class="shots">
-          <img src="assets/screenshot-main.png" alt="Scratch dual-deck main screen">
-          <img src="assets/screenshot-eq.png" alt="Scratch graphical EQ">
-          <img src="assets/screenshot-settings.png" alt="Scratch settings screen">
-        </div>
-      </section>
-
-      <section>
-        <div class="privacy-callout">
-          <div>
-            <h2 style="margin-bottom:6px">Privacy comes standard</h2>
-            <p>Scratch does not collect, transmit, sell, or share personal data. The app has no network permission; library data and caches stay on your device.</p>
-          </div>
-          <a class="button secondary" href="privacy/">Read the policy</a>
-        </div>
-      </section>
-    </main>
-
-    <footer>
-      <p>Scratch is developed by Tasos Kleisas. Android and Linux desktop builds share the same DSP.</p>
-      <p><a href="privacy/">Privacy</a> · <a href="mailto:tasos.kleisas@gmail.com">tasos.kleisas@gmail.com</a></p>
-    </footer>
-  </div>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>
