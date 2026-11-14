@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Privacy Policy — Scratch</title>
-  <meta name="description" content="Scratch privacy policy: local-first processing, no analytics, no ads, no account, no network permission.">
+  <meta name="description" content="Scratch privacy policy: local-first processing, no analytics, no ads, no account, and optional local-network Ableton Link.">
   <meta name="theme-color" content="#05080b">
   <link rel="icon" href="../assets/icon.png">
   <link rel="stylesheet" href="../assets/style.css">
@@ -31,7 +31,7 @@
   <main class="wrap legal">
     <p class="eyebrow">Privacy · Android</p>
     <h1>Privacy Policy</h1>
-    <p class="updated">Last updated: November 3, 2026</p>
+    <p class="updated">Last updated: November 14, 2026</p>
 
     <p>
       Scratch is an Android DJ application developed by Tasos Kleisas as a
@@ -75,19 +75,25 @@
       <li>No account or sign-in is required.</li>
       <li>No analytics, advertising, crash-reporting, or tracking SDKs are included.</li>
       <li>No data is sold or shared with third parties.</li>
-      <li>Scratch does not request the Android internet permission.</li>
+      <li>
+        Scratch declares Android network permissions only for optional Ableton
+        Link discovery on the local network. Link is off by default; music and
+        library metadata are not uploaded.
+      </li>
     </ul>
 
     <h2>Permissions</h2>
-    <p>Scratch requests only the permissions needed to read your local audio library:</p>
+    <p>Scratch requests the permissions needed for local playback and optional Link sync:</p>
     <ul>
       <li><strong>Read media audio</strong> (Android 13 and later) lets Scratch read audio files you choose to load and play.</li>
       <li><strong>Read external storage</strong> (Android 12 and earlier) provides the same local audio-library access on older Android versions.</li>
+      <li><strong>Internet, network state, and Wi-Fi multicast</strong> are used only for optional Ableton Link discovery on the local network. Link is off by default.</li>
     </ul>
     <p>
-      These permissions are used only to read audio files for playback. Scratch
-      does not modify or upload your library, and it does not request
-      microphone, camera, location, contacts, or photo access.
+      These permissions are used only to read audio files for playback and, when
+      you enable Link, to discover other Link apps on the local network. Scratch
+      does not modify or upload your library, and it does not request microphone,
+      camera, location, contacts, or photo access.
     </p>
 
     <h2>Android backups</h2>
@@ -100,10 +106,11 @@
 
     <h2>Third-party components</h2>
     <p>
-      Scratch uses open-source libraries including Oboe, AndroidX/Compose, and
-      YAWN DSP. These libraries run locally and do not collect personal data on
-      behalf of Scratch. Their licenses are included in the app's source
-      distribution.
+      Scratch uses open-source libraries including Oboe, AndroidX/Compose,
+      YAWN DSP, and Ableton Link. Ableton Link is dual-licensed under GPLv2+ or
+      a proprietary license; Scratch uses the GPLv2+ option. These libraries run
+      locally and do not collect personal data on behalf of Scratch. Their
+      licenses are included in the app's source distribution.
     </p>
 
     <h2>Children's privacy</h2>
